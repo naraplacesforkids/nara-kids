@@ -1,10 +1,44 @@
 {
-  "generatedAt": "2026-11-30T01:55:58.594586+00:00",
+  "generatedAt": "2026-12-01T09:23:28.369467+00:00",
   "weekendStart": "2026-12-05",
   "weekendEnd": "2026-12-06",
   "mondayAfter": "2026-12-07",
   "holidayDates": [],
   "events": [
+    {
+      "id": "c8102a33791595b8",
+      "title": "【参加無料】世界にひとつだけ！「スノードームを作ろう！」ワークショップ開催",
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "city": "Kashihara",
+      "location": "AEON Mall Kashihara",
+      "description": "クリスマスシーズンにぴったりな、オリジナルのスノードーム作りを体験しませんか？ 作り方はとってもかんたん！お好きなパーツとキラキラを選ぶだけなので、小さなお子さまから大人の方まで楽しくご参加いただけます。 つくり方はかんたん3ステップ！ パーツをえらぶ キラキラをえらぶ ドームに入れて完成！ 作ったスノードー",
+      "url": "https://kashihara.aeonmall.jp/event/09b0b814-46ae-47bc-8740-ba94deb52654",
+      "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "special"
+    },
+    {
+      "id": "3cfc088913cfdf7d",
+      "title": "橿原運動公園クリスマス＆フリーマーケット笑マルシェ 期間",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "city": "Kashihara",
+      "location": "",
+      "description": "１２月5日(土)10：00～18：00 橿原運動公園の南エリアにて、クリスマスイベント キッチンカー出店 ステージ企画 フリーマーケット(10：00～16：00) モルック大会 17：00～バラ園にてイルミネーション点灯 ※雨天時は12月12日(土)に変更になります。",
+      "url": "https://event.nsa.pref.nara.jp/events/01M74GNRRA9FFYS5CT2ZHE9GG2",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "special"
+    },
     {
       "id": "fedca0cb85046fcd",
       "title": "eスポーツフェスタ",
@@ -108,7 +142,7 @@
       "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-11-30T01:55:58.341818+00:00",
+  "sourceUpdatedAt": "2026-12-01T09:23:28.187278+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }
