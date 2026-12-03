@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:06:04.465807+00:00",
+  "updatedAt": "2026-12-03T20:32:59.232389+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -39,6 +39,23 @@
       "location": "",
       "description": "開催時期：令和8年10月27日（火曜日）～令和9年1月24日（日曜日） 展示会場：橿原市昆虫館 本館2階 標本展示室3 古くから文化が開け、人の暮らしと自然が関わって形成されてきた地、橿原。そして...",
       "url": "https://event.nsa.pref.nara.jp/events/01M56EXE98X0FSTBZ875CVA09W",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
+      "free": false,
+      "costKnown": false,
+      "reviewStatus": "unverified",
+      "discoveredFrom": "public_event_listing",
+      "priceType": "unknown",
+      "priceNote": ""
+    },
+    {
+      "id": "dca4e08189068174",
+      "title": "広報かしはら2026年9月号 親子関係形成支援事業（後期）",
+      "start": "2026-10-30",
+      "end": "2026-12-11",
+      "city": "Kashihara",
+      "location": "",
+      "description": "",
+      "url": "https://event.nsa.pref.nara.jp/events/01M3EJJ6JQS8J46CVWWC5C34N9",
       "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
