@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:41:10.624347+00:00",
+  "generatedAt": "2026-12-07T01:52:23.186645+00:00",
   "weekendStart": "2026-12-12",
   "weekendEnd": "2026-12-13",
   "mondayAfter": "2026-12-14",
@@ -57,6 +57,23 @@
       "section": "ongoing"
     },
     {
+      "id": "b96869c6fe5562c7",
+      "title": "橿原考古学研究所アトリウム展示「写真でみる奈良の石造物とコケ」の開催",
+      "start": "2026-11-27",
+      "end": "2027-01-26",
+      "city": "Kashihara",
+      "location": "",
+      "description": "",
+      "url": "https://event.nsa.pref.nara.jp/events/01M8DF4W5P95PY207T32ZDPQJ7",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "ongoing"
+    },
+    {
       "id": "ff3d9d18d07dc7ec",
       "title": "県民だより奈良2026年12月号 アトリウム展示『写真でみる奈良の石造物とコケ』",
       "start": "2026-11-27",
@@ -106,9 +123,26 @@
       "priceNote": "",
       "reviewStatus": "unverified",
       "section": "ongoing"
+    },
+    {
+      "id": "c0b3a962c8212094",
+      "title": "「2026秋・冬 平群ブランド収穫＆フラワーフェスタ」の開催",
+      "start": "2026-10-17",
+      "end": "2026-12-13",
+      "city": "Heguri",
+      "location": "",
+      "description": "奈良県内18カ所の「道の駅」は、それぞれ特徴があり、地域の魅力を高めています。 道の駅「大和路へぐり」では、2020(令和2)年12月に「道の駅大和路へぐり未来プロジェクト」を策定、実行開始し、「古...",
+      "url": "https://event.nsa.pref.nara.jp/events/01M4YJ3HQ2PC1TCJXE1J0H3AS7",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-06T01:41:10.455245+00:00",
+  "sourceUpdatedAt": "2026-12-07T01:52:22.988698+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }
