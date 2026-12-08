@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:52:22.988698+00:00",
+  "updatedAt": "2026-12-08T06:45:11.146066+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -133,23 +133,6 @@
       "priceNote": ""
     },
     {
-      "id": "77c153e1c1bfd7b9",
-      "title": "広報かしはら2026年11月号 子育て講座「親子で楽しく音楽表現」",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "city": "Kashihara",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M6CMGXM33C8ADY6ZDNYDY2DN",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": ""
-    },
-    {
       "id": "1ab28c83d43b9f84",
       "title": "広報かしはら2026年11月号 すこやか子ども相談",
       "start": "2026-12-07",
@@ -175,6 +158,23 @@
       "location": "AEON Mall Kashihara",
       "description": "冬の訪れとともに、SK-IIのピテラ(TM)が雪の結晶に姿を変え,SK-IIならではの、クリスマスの魔法をかけます。 子どものようにピュアな心とときめきと共に、クリアな素肌で素敵な冬を過ごせるように、SK-IIの魅力を詰めこんだ数量限定ホリデーコフレが登場。​ 子どものようにピュアな心とときめきと共に、クリア",
       "url": "https://kashihara.aeonmall.jp/event/c1235ed2-91c9-46f9-a95d-604dd08ff16d",
+      "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "reviewStatus": "unverified",
+      "discoveredFrom": "public_event_listing",
+      "priceType": "unknown",
+      "priceNote": ""
+    },
+    {
+      "id": "ce304f770af7d343",
+      "title": "【12月17日、18日】キッズ遊園地 乗り物パーク",
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "city": "Kashihara",
+      "location": "AEON Mall Kashihara",
+      "description": "色々な乗り物が遊べるキッズ遊園地乗り物パークがイオンモール橿原に登場！ ボールプールやミニコースターなど内容盛りだくさん！ キッズ遊園地のLINEお友達追加で、遊び時間が再入場のできる1日フリーパスにレベルアップ！ 皆さまのご来場を心よりお待ちしております。 【対象】0〜8歳 【参加費】30分600円 ※保護",
+      "url": "https://kashihara.aeonmall.jp/event/462e862f-1c40-41c6-b66c-18819bfb3ffe",
       "provider": "AEON Mall Kashihara Events",
       "free": false,
       "costKnown": false,
