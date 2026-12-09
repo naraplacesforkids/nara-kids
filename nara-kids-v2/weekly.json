@@ -1,10 +1,27 @@
 {
-  "generatedAt": "2026-12-08T06:45:11.409380+00:00",
+  "generatedAt": "2026-12-09T04:46:43.414908+00:00",
   "weekendStart": "2026-12-12",
   "weekendEnd": "2026-12-13",
   "mondayAfter": "2026-12-14",
   "holidayDates": [],
   "events": [
+    {
+      "id": "4a681e11aaeae6e7",
+      "title": "令和8年12月12日（土）開催 二上エキマエマルシェ 期間",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Unconfirmed",
+      "location": "",
+      "description": "新しくなった二上駅前広場で、つながる・集う・楽しむ1日を。 キッチンカーや地元の人気グルメ、地元農産物の販売、雑貨販売、ワークショップ、子ども向けの遊び場など、駅前で気軽に楽しめるマルシェを開催しま...",
+      "url": "https://event.nsa.pref.nara.jp/events/01M5KXVVCDR3QNP0NC2QAVRK6R",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "special"
+    },
     {
       "id": "0393a13c193a806f",
       "title": "木下大サーカス",
@@ -142,7 +159,7 @@
       "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-08T06:45:11.146066+00:00",
+  "sourceUpdatedAt": "2026-12-09T04:46:43.215791+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }

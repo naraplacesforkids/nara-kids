@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:45:11.146066+00:00",
+  "updatedAt": "2026-12-09T04:46:43.215791+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -133,23 +133,6 @@
       "priceNote": ""
     },
     {
-      "id": "1ab28c83d43b9f84",
-      "title": "広報かしはら2026年11月号 すこやか子ども相談",
-      "start": "2026-12-07",
-      "end": "2026-12-08",
-      "city": "Kashihara",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M6D881XMXW7SDSZXPV5RMPF8",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": ""
-    },
-    {
       "id": "90f41c8f533aeeb8",
       "title": "子どものようなときめきを、ずっと。ピテラ(TM)エッセンス体感イベント",
       "start": "2026-12-11",
@@ -159,6 +142,23 @@
       "description": "冬の訪れとともに、SK-IIのピテラ(TM)が雪の結晶に姿を変え,SK-IIならではの、クリスマスの魔法をかけます。 子どものようにピュアな心とときめきと共に、クリアな素肌で素敵な冬を過ごせるように、SK-IIの魅力を詰めこんだ数量限定ホリデーコフレが登場。​ 子どものようにピュアな心とときめきと共に、クリア",
       "url": "https://kashihara.aeonmall.jp/event/c1235ed2-91c9-46f9-a95d-604dd08ff16d",
       "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "reviewStatus": "unverified",
+      "discoveredFrom": "public_event_listing",
+      "priceType": "unknown",
+      "priceNote": ""
+    },
+    {
+      "id": "4a681e11aaeae6e7",
+      "title": "令和8年12月12日（土）開催 二上エキマエマルシェ 期間",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Unconfirmed",
+      "location": "",
+      "description": "新しくなった二上駅前広場で、つながる・集う・楽しむ1日を。 キッチンカーや地元の人気グルメ、地元農産物の販売、雑貨販売、ワークショップ、子ども向けの遊び場など、駅前で気軽に楽しめるマルシェを開催しま...",
+      "url": "https://event.nsa.pref.nara.jp/events/01M5KXVVCDR3QNP0NC2QAVRK6R",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
       "reviewStatus": "unverified",
