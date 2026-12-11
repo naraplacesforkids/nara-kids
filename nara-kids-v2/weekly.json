@@ -1,10 +1,44 @@
 {
-  "generatedAt": "2026-12-10T11:02:18.495662+00:00",
+  "generatedAt": "2026-12-11T10:14:01.543643+00:00",
   "weekendStart": "2026-12-12",
   "weekendEnd": "2026-12-13",
   "mondayAfter": "2026-12-14",
   "holidayDates": [],
   "events": [
+    {
+      "id": "e04f9072c0653fcb",
+      "title": "世界にひとつだけ！クリスマスツリーワークショップ",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "city": "Kashihara",
+      "location": "AEON Mall Kashihara",
+      "description": "各日先着200名さま限定手のひらサイズのクリスマスツリー型の木の板に、好きな色や模様を自由にペイントしよう！ カラフルに仕上げたり、クリスマスらしい模様を描いたり、世界にひとつだけのオリジナルツリーが作れます。 さらに、参加者にはかわいいクリスマスキャンディーをプレゼント！ ぜひご家族皆さんでクリスマスの思い",
+      "url": "https://kashihara.aeonmall.jp/event/02d61b02-2119-4c7c-a31d-17ef306b9981",
+      "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "special"
+    },
+    {
+      "id": "4775fe45284f6ef1",
+      "title": "新型車乗り比べ体験会",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "city": "Kashihara",
+      "location": "AEON Mall Kashihara",
+      "description": "Carjanyにてイオンモール橿原（1F サンシャインコート）で展示会及び試乗会を開催！！ 各メーカーの新型車ラインナップ（セット別）乗り比べができます。 ご試乗されたい方はぜひ会場まで足お運びください。 スタッフ一同、皆さまのご来場を心よりお待ちしております。 ーーーーーーーーーーーーーーーーーーーー ＊来",
+      "url": "https://kashihara.aeonmall.jp/event/68ee11a5-f2b9-4e0e-9b87-1e2c5ec7b230",
+      "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "special"
+    },
     {
       "id": "4a681e11aaeae6e7",
       "title": "令和8年12月12日（土）開催 二上エキマエマルシェ 期間",
@@ -159,7 +193,7 @@
       "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-10T11:02:17.913568+00:00",
+  "sourceUpdatedAt": "2026-12-11T10:14:01.316659+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }
