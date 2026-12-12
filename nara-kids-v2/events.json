@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:14:01.316659+00:00",
+  "updatedAt": "2026-12-12T10:31:32.872902+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -10,6 +10,23 @@
   ],
   "errors": [],
   "events": [
+    {
+      "id": "55dd3de1cf1f0d92",
+      "title": "広報かしはら2026年6月号 こども科学館「教育プログラム」",
+      "start": "2026-07-12",
+      "end": "2026-12-12",
+      "city": "Kashihara",
+      "location": "",
+      "description": "",
+      "url": "https://event.nsa.pref.nara.jp/events/01KTJB9KSAYPRFM2VEK1HCHG83",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
+      "free": false,
+      "costKnown": false,
+      "reviewStatus": "unverified",
+      "discoveredFrom": "public_event_listing",
+      "priceType": "unknown",
+      "priceNote": ""
+    },
     {
       "id": "0393a13c193a806f",
       "title": "木下大サーカス",
@@ -65,23 +82,6 @@
       "priceNote": ""
     },
     {
-      "id": "dca4e08189068174",
-      "title": "広報かしはら2026年9月号 親子関係形成支援事業（後期）",
-      "start": "2026-10-30",
-      "end": "2026-12-11",
-      "city": "Kashihara",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M3EJJ6JQS8J46CVWWC5C34N9",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": ""
-    },
-    {
       "id": "c1a8a50b92e85c2f",
       "title": "ウィンターイルミネーション「光と森のSymphony」",
       "start": "2026-11-06",
@@ -107,23 +107,6 @@
       "location": "",
       "description": "",
       "url": "https://event.nsa.pref.nara.jp/events/01M8R462N3D8C5BQDZJN4NVHC7",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": ""
-    },
-    {
-      "id": "b96869c6fe5562c7",
-      "title": "橿原考古学研究所アトリウム展示「写真でみる奈良の石造物とコケ」の開催",
-      "start": "2026-11-27",
-      "end": "2027-01-26",
-      "city": "Kashihara",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M8DF4W5P95PY207T32ZDPQJ7",
       "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
