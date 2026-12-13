@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:31:32.872902+00:00",
+  "updatedAt": "2026-12-13T08:34:46.456749+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -10,23 +10,6 @@
   ],
   "errors": [],
   "events": [
-    {
-      "id": "55dd3de1cf1f0d92",
-      "title": "広報かしはら2026年6月号 こども科学館「教育プログラム」",
-      "start": "2026-07-12",
-      "end": "2026-12-12",
-      "city": "Kashihara",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01KTJB9KSAYPRFM2VEK1HCHG83",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": ""
-    },
     {
       "id": "0393a13c193a806f",
       "title": "木下大サーカス",
@@ -151,7 +134,7 @@
     },
     {
       "id": "4775fe45284f6ef1",
-      "title": "新型車乗り比べ体験会",
+      "title": "最終日 新型車乗り比べ体験会",
       "start": "2026-12-12",
       "end": "2026-12-13",
       "city": "Kashihara",
@@ -168,7 +151,7 @@
     },
     {
       "id": "e04f9072c0653fcb",
-      "title": "世界にひとつだけ！クリスマスツリーワークショップ",
+      "title": "最終日 世界にひとつだけ！クリスマスツリーワークショップ",
       "start": "2026-12-12",
       "end": "2026-12-13",
       "city": "Kashihara",
@@ -176,23 +159,6 @@
       "description": "各日先着200名さま限定手のひらサイズのクリスマスツリー型の木の板に、好きな色や模様を自由にペイントしよう！ カラフルに仕上げたり、クリスマスらしい模様を描いたり、世界にひとつだけのオリジナルツリーが作れます。 さらに、参加者にはかわいいクリスマスキャンディーをプレゼント！ ぜひご家族皆さんでクリスマスの思い",
       "url": "https://kashihara.aeonmall.jp/event/02d61b02-2119-4c7c-a31d-17ef306b9981",
       "provider": "AEON Mall Kashihara Events",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": ""
-    },
-    {
-      "id": "4a681e11aaeae6e7",
-      "title": "令和8年12月12日（土）開催 二上エキマエマルシェ 期間",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "city": "Unconfirmed",
-      "location": "",
-      "description": "新しくなった二上駅前広場で、つながる・集う・楽しむ1日を。 キッチンカーや地元の人気グルメ、地元農産物の販売、雑貨販売、ワークショップ、子ども向けの遊び場など、駅前で気軽に楽しめるマルシェを開催しま...",
-      "url": "https://event.nsa.pref.nara.jp/events/01M5KXVVCDR3QNP0NC2QAVRK6R",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
       "reviewStatus": "unverified",
