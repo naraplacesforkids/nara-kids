@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:58:56.351243+00:00",
+  "updatedAt": "2026-12-15T14:58:51.804284+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -142,6 +142,23 @@
       "description": "冬の訪れとともに、SK-IIのピテラ(TM)が雪の結晶に姿を変え,SK-IIならではの、クリスマスの魔法をかけます。 子どものようにピュアな心とときめきと共に、クリアな素肌で素敵な冬を過ごせるように、SK-IIの魅力を詰めこんだ数量限定ホリデーコフレが登場。​ 子どものようにピュアな心とときめきと共に、クリア",
       "url": "https://kashihara.aeonmall.jp/event/c1235ed2-91c9-46f9-a95d-604dd08ff16d",
       "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "reviewStatus": "unverified",
+      "discoveredFrom": "public_event_listing",
+      "priceType": "unknown",
+      "priceNote": ""
+    },
+    {
+      "id": "b4a94c5733455125",
+      "title": "広報かしはら2026年12月号 バブバブタイム しらかしこども広場会場",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "city": "Kashihara",
+      "location": "",
+      "description": "",
+      "url": "https://event.nsa.pref.nara.jp/events/01M94HDPFBCY9S4YB1HW9765MJ",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
       "reviewStatus": "unverified",
