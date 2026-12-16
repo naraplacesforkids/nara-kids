@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:58:51.804284+00:00",
+  "updatedAt": "2026-12-16T09:12:03.109463+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -150,14 +150,14 @@
       "priceNote": ""
     },
     {
-      "id": "b4a94c5733455125",
-      "title": "広報かしはら2026年12月号 バブバブタイム しらかしこども広場会場",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
+      "id": "bff229a770043d04",
+      "title": "広報かしはら2026年12月号 出張ひろば",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
       "city": "Kashihara",
       "location": "",
       "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M94HDPFBCY9S4YB1HW9765MJ",
+      "url": "https://event.nsa.pref.nara.jp/events/01M94HDPFCGA6DRCTVK0JAXCWF",
       "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
