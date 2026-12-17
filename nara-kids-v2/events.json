@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:59:39.345038+00:00",
+  "updatedAt": "2026-12-17T23:37:58.885611+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -133,6 +133,23 @@
       "priceNote": ""
     },
     {
+      "id": "6bb119e66e2d9650",
+      "title": "広報かしはら2026年12月号 バブバブタイム こども広場",
+      "start": "2026-12-08",
+      "end": "2026-12-18",
+      "city": "Kashihara",
+      "location": "",
+      "description": "",
+      "url": "https://event.nsa.pref.nara.jp/events/01M94HDP969FW27GZ9RB1W8MX2",
+      "provider": "Nara Prefecture Event Aggregator: Kashihara",
+      "free": false,
+      "costKnown": false,
+      "reviewStatus": "unverified",
+      "discoveredFrom": "public_event_listing",
+      "priceType": "unknown",
+      "priceNote": ""
+    },
+    {
       "id": "90f41c8f533aeeb8",
       "title": "子どものようなときめきを、ずっと。ピテラ(TM)エッセンス体感イベント",
       "start": "2026-12-11",
@@ -159,23 +176,6 @@
       "description": "色々な乗り物が遊べるキッズ遊園地乗り物パークがイオンモール橿原に登場！ ボールプールやミニコースターなど内容盛りだくさん！ キッズ遊園地のLINEお友達追加で、遊び時間が再入場のできる1日フリーパスにレベルアップ！ 皆さまのご来場を心よりお待ちしております。 【対象】0〜8歳 【参加費】30分600円 ※保護",
       "url": "https://kashihara.aeonmall.jp/event/462e862f-1c40-41c6-b66c-18819bfb3ffe",
       "provider": "AEON Mall Kashihara Events",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": ""
-    },
-    {
-      "id": "fc5873a9d7c7745f",
-      "title": "＜12月17日開催＞「ぬりえ体験ひろば」参加者募集！",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "city": "Kashihara",
-      "location": "",
-      "description": "橿原市市民活動登録団体・個人のイベントのご案内です。 大人のわくわくぬりえ時間！！＜11月から2部制になりました＞ ぬりえ体験ひろばを開催します。 ぬりえは完全手作りで、太い線で塗りやすい。 お一人...",
-      "url": "https://event.nsa.pref.nara.jp/events/01M8DBN880CP4ZRN4AW6QXDYZ5",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
       "reviewStatus": "unverified",
