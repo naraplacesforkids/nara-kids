@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:14:21.193631+00:00",
+  "generatedAt": "2026-12-25T23:58:40.823238+00:00",
   "weekendStart": "2026-12-26",
   "weekendEnd": "2026-12-27",
   "mondayAfter": "2026-12-28",
@@ -74,23 +74,6 @@
       "section": "ongoing"
     },
     {
-      "id": "b96869c6fe5562c7",
-      "title": "橿原考古学研究所アトリウム展示「写真でみる奈良の石造物とコケ」の開催",
-      "start": "2026-11-27",
-      "end": "2027-01-26",
-      "city": "Kashihara",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M8DF4W5P95PY207T32ZDPQJ7",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "priceType": "unknown",
-      "priceNote": "",
-      "reviewStatus": "unverified",
-      "section": "ongoing"
-    },
-    {
       "id": "6fb42c84ae3b888b",
       "title": "イルミネーションinかしはら",
       "start": "2026-12-05",
@@ -142,7 +125,7 @@
       "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-25T00:14:20.936432+00:00",
+  "sourceUpdatedAt": "2026-12-25T23:58:40.666307+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }
