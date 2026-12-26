@@ -1,19 +1,21 @@
 {
-  "generatedAt": "2026-12-25T23:58:40.823238+00:00",
-  "weekendStart": "2026-12-26",
-  "weekendEnd": "2026-12-27",
-  "mondayAfter": "2026-12-28",
-  "holidayDates": [],
+  "generatedAt": "2026-12-26T23:40:04.916563+00:00",
+  "weekendStart": "2027-01-02",
+  "weekendEnd": "2027-01-03",
+  "mondayAfter": "2027-01-04",
+  "holidayDates": [
+    "2027-01-01"
+  ],
   "events": [
     {
-      "id": "dc812460c79abdd0",
-      "title": "スーパー戦隊ヒーロー ショー",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
+      "id": "b5c9e4a54b26ac0c",
+      "title": "【予告】ユニクロ・GU新年祭",
+      "start": "2027-01-01",
+      "end": "2027-01-07",
       "city": "Kashihara",
       "location": "AEON Mall Kashihara",
-      "description": "歴代スーパー戦隊ヒーローの中から、5人のヒーローが集結！！ショー終了後にグループ撮影会を実施いたします。お手持ちのカメラでお楽しみください。",
-      "url": "https://kashihara.aeonmall.jp/event/6e094f73-5640-43c4-b6b5-e28cad733536",
+      "description": "【予告】ユニクロ新年祭！ ユニクロ新年祭を1/1（金）から開催します！新年ならではのお買い得な商品や、嬉しい企画をご用意しています。ユニクロ新年祭は1月7日(木)まで！新年祭の開催をどうぞお楽しみに！https://www.uniqlo.com/jp/ja/special-feature/nenmatsu-n",
+      "url": "https://kashihara.aeonmall.jp/event/9cd18bb9-e8f1-4666-8915-1b2bfdba927c",
       "provider": "AEON Mall Kashihara Events",
       "free": false,
       "costKnown": false,
@@ -89,43 +91,9 @@
       "priceNote": "",
       "reviewStatus": "unverified",
       "section": "ongoing"
-    },
-    {
-      "id": "add56f9332a097bb",
-      "title": "ユニクロ・GU年末祭",
-      "start": "2026-12-18",
-      "end": "2026-12-31",
-      "city": "Kashihara",
-      "location": "AEON Mall Kashihara",
-      "description": "お得が次々やってくる14日間。今年最後の感謝を込めた、ユニクロ年末祭を開催中 ！ のべ100商品以上がお買い得になる14日間。ユニクロの代表作を年末特価でご用意しています。 ユニクロ年末祭は12月31日(木)まで！ぜひこの機会に、年末祭でのお買い物をお楽しみください。https://www.uniqlo.co",
-      "url": "https://kashihara.aeonmall.jp/event/753a1fc5-5516-437b-9abc-2875eb67e232",
-      "provider": "AEON Mall Kashihara Events",
-      "free": false,
-      "costKnown": false,
-      "priceType": "unknown",
-      "priceNote": "",
-      "reviewStatus": "unverified",
-      "section": "ongoing"
-    },
-    {
-      "id": "ef981891a2151d89",
-      "title": "広報五條2026年11月号 イルミネーション2026",
-      "start": "2026-11-27",
-      "end": "2026-12-27",
-      "city": "Unconfirmed",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M7GAA5ADEHF1HTTB436KV6N8",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "priceType": "unknown",
-      "priceNote": "",
-      "reviewStatus": "unverified",
-      "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-25T23:58:40.666307+00:00",
+  "sourceUpdatedAt": "2026-12-26T23:40:04.731129+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }

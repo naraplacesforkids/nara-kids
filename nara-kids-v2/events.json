@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:58:40.666307+00:00",
+  "updatedAt": "2026-12-26T23:40:04.731129+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -122,7 +122,7 @@
       "end": "2026-12-27",
       "city": "Kashihara",
       "location": "AEON Mall Kashihara",
-      "description": "歴代スーパー戦隊ヒーローの中から、5人のヒーローが集結！！ショー終了後にグループ撮影会を実施いたします。お手持ちのカメラでお楽しみください。",
+      "description": "日程 2026/12/27 (日) 時間 ①13:00～ ②15:00～ 場所 ウエスト・ビレッジ noNIWAコート 先着人数 観覧無料 各回先着60組さま（1組4名さままで） スーパー戦隊ヒーロー...",
       "url": "https://kashihara.aeonmall.jp/event/6e094f73-5640-43c4-b6b5-e28cad733536",
       "provider": "AEON Mall Kashihara Events",
       "free": false,
@@ -130,7 +130,10 @@
       "reviewStatus": "unverified",
       "discoveredFrom": "public_event_listing",
       "priceType": "unknown",
-      "priceNote": ""
+      "priceNote": "",
+      "additionalSources": [
+        "https://event.nsa.pref.nara.jp/events/01M9VV7JA7P37Y5T5YQS5ZAN0V"
+      ]
     },
     {
       "id": "b5c9e4a54b26ac0c",
