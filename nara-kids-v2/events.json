@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:40:04.731129+00:00",
+  "updatedAt": "2026-12-27T23:50:59.671566+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -65,14 +65,14 @@
       "priceNote": ""
     },
     {
-      "id": "ef981891a2151d89",
-      "title": "広報五條2026年11月号 イルミネーション2026",
+      "id": "b96869c6fe5562c7",
+      "title": "橿原考古学研究所アトリウム展示「写真でみる奈良の石造物とコケ」の開催",
       "start": "2026-11-27",
-      "end": "2026-12-27",
-      "city": "Unconfirmed",
+      "end": "2027-01-26",
+      "city": "Kashihara",
       "location": "",
       "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M7GAA5ADEHF1HTTB436KV6N8",
+      "url": "https://event.nsa.pref.nara.jp/events/01M8DF4W5P95PY207T32ZDPQJ7",
       "provider": "Nara Prefecture Event Aggregator: Kashihara",
       "free": false,
       "costKnown": false,
@@ -114,26 +114,6 @@
       "discoveredFrom": "public_event_listing",
       "priceType": "unknown",
       "priceNote": ""
-    },
-    {
-      "id": "dc812460c79abdd0",
-      "title": "スーパー戦隊ヒーロー ショー",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "city": "Kashihara",
-      "location": "AEON Mall Kashihara",
-      "description": "日程 2026/12/27 (日) 時間 ①13:00～ ②15:00～ 場所 ウエスト・ビレッジ noNIWAコート 先着人数 観覧無料 各回先着60組さま（1組4名さままで） スーパー戦隊ヒーロー...",
-      "url": "https://kashihara.aeonmall.jp/event/6e094f73-5640-43c4-b6b5-e28cad733536",
-      "provider": "AEON Mall Kashihara Events",
-      "free": false,
-      "costKnown": false,
-      "reviewStatus": "unverified",
-      "discoveredFrom": "public_event_listing",
-      "priceType": "unknown",
-      "priceNote": "",
-      "additionalSources": [
-        "https://event.nsa.pref.nara.jp/events/01M9VV7JA7P37Y5T5YQS5ZAN0V"
-      ]
     },
     {
       "id": "b5c9e4a54b26ac0c",
