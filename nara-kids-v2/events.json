@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:57:22.209770+00:00",
+  "updatedAt": "2026-12-30T01:20:05.932096+00:00",
   "sources": [
     "Kashihara City",
     "Tenri City",
@@ -107,6 +107,23 @@
       "location": "AEON Mall Kashihara",
       "description": "お得が次々やってくる14日間。今年最後の感謝を込めた、ユニクロ年末祭を開催中 ！ のべ100商品以上がお買い得になる14日間。ユニクロの代表作を年末特価でご用意しています。 ユニクロ年末祭は12月31日(木)まで！ぜひこの機会に、年末祭でのお買い物をお楽しみください。https://www.uniqlo.co",
       "url": "https://kashihara.aeonmall.jp/event/753a1fc5-5516-437b-9abc-2875eb67e232",
+      "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "reviewStatus": "unverified",
+      "discoveredFrom": "public_event_listing",
+      "priceType": "unknown",
+      "priceNote": ""
+    },
+    {
+      "id": "6deef6afb4fbc3ca",
+      "title": "～新春 獅子舞練歩き＆ちんどんパレード～",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "city": "Kashihara",
+      "location": "AEON Mall Kashihara",
+      "description": "■獅子舞練歩き （1月1日・2日開催） 「家内安全」「商売繁盛」「無病息災」「五穀豊穣」などご利益満載の獅子が館内を練り歩きます。 頭を「ガブッ」とかまれるとその一年は、幸せに暮らせると言われる縁起物。 ■ちんどんパレード （1月3日・4日開催） 華やかな和服姿で心弾む演奏をめでたく愉快にお届けいたいます。",
+      "url": "https://kashihara.aeonmall.jp/event/39377f4f-9311-44a8-b3a6-7b4d689efc13",
       "provider": "AEON Mall Kashihara Events",
       "free": false,
       "costKnown": false,

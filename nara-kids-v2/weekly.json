@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:57:22.446593+00:00",
+  "generatedAt": "2026-12-30T01:20:06.172673+00:00",
   "weekendStart": "2027-01-02",
   "weekendEnd": "2027-01-03",
   "mondayAfter": "2027-01-04",
@@ -16,6 +16,23 @@
       "location": "AEON Mall Kashihara",
       "description": "【予告】ユニクロ新年祭！ ユニクロ新年祭を1/1（金）から開催します！新年ならではのお買い得な商品や、嬉しい企画をご用意しています。ユニクロ新年祭は1月7日(木)まで！新年祭の開催をどうぞお楽しみに！https://www.uniqlo.com/jp/ja/special-feature/nenmatsu-n",
       "url": "https://kashihara.aeonmall.jp/event/9cd18bb9-e8f1-4666-8915-1b2bfdba927c",
+      "provider": "AEON Mall Kashihara Events",
+      "free": false,
+      "costKnown": false,
+      "priceType": "unknown",
+      "priceNote": "",
+      "reviewStatus": "unverified",
+      "section": "special"
+    },
+    {
+      "id": "6deef6afb4fbc3ca",
+      "title": "～新春 獅子舞練歩き＆ちんどんパレード～",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "city": "Kashihara",
+      "location": "AEON Mall Kashihara",
+      "description": "■獅子舞練歩き （1月1日・2日開催） 「家内安全」「商売繁盛」「無病息災」「五穀豊穣」などご利益満載の獅子が館内を練り歩きます。 頭を「ガブッ」とかまれるとその一年は、幸せに暮らせると言われる縁起物。 ■ちんどんパレード （1月3日・4日開催） 華やかな和服姿で心弾む演奏をめでたく愉快にお届けいたいます。",
+      "url": "https://kashihara.aeonmall.jp/event/39377f4f-9311-44a8-b3a6-7b4d689efc13",
       "provider": "AEON Mall Kashihara Events",
       "free": false,
       "costKnown": false,
@@ -110,7 +127,7 @@
       "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-29T02:57:22.209770+00:00",
+  "sourceUpdatedAt": "2026-12-30T01:20:05.932096+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }
