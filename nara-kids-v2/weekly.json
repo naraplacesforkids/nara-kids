@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:20:06.172673+00:00",
+  "generatedAt": "2026-12-31T01:02:09.204096+00:00",
   "weekendStart": "2027-01-02",
   "weekendEnd": "2027-01-03",
   "mondayAfter": "2027-01-04",
@@ -127,7 +127,7 @@
       "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-30T01:20:05.932096+00:00",
+  "sourceUpdatedAt": "2026-12-31T01:02:08.965652+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }
