@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:24:27.371034+00:00",
+  "generatedAt": "2027-01-01T01:23:59.052300+00:00",
   "weekendStart": "2027-01-02",
   "weekendEnd": "2027-01-03",
   "mondayAfter": "2027-01-04",
@@ -8,14 +8,14 @@
   ],
   "events": [
     {
-      "id": "b5c9e4a54b26ac0c",
-      "title": "【予告】ユニクロ・GU新年祭",
+      "id": "de06edced040bae0",
+      "title": "ユニクロ・GU新年祭開催中！",
       "start": "2027-01-01",
       "end": "2027-01-07",
       "city": "Kashihara",
       "location": "AEON Mall Kashihara",
-      "description": "【予告】ユニクロ新年祭！ ユニクロ新年祭を1/1（金）から開催します！新年ならではのお買い得な商品や、嬉しい企画をご用意しています。ユニクロ新年祭は1月7日(木)まで！新年祭の開催をどうぞお楽しみに！https://www.uniqlo.com/jp/ja/special-feature/nenmatsu-n",
-      "url": "https://kashihara.aeonmall.jp/event/9cd18bb9-e8f1-4666-8915-1b2bfdba927c",
+      "description": "ユニクロ新年祭！ 新しい年を、新しい服で！ ユニクロ新年祭を開催中 ！新年ならではのお買い得な商品や、嬉しい企画をご用意しています。ユニクロ新年祭は1月7日(木)まで！ぜひこの機会に、新年祭でのお買い物をお楽しみください。https://www.uniqlo.com/jp/ja/special-feature",
+      "url": "https://kashihara.aeonmall.jp/event/9bd782b1-d446-4811-9c3c-04944190e8ea",
       "provider": "AEON Mall Kashihara Events",
       "free": false,
       "costKnown": false,
@@ -93,23 +93,6 @@
       "section": "ongoing"
     },
     {
-      "id": "b96869c6fe5562c7",
-      "title": "橿原考古学研究所アトリウム展示「写真でみる奈良の石造物とコケ」の開催",
-      "start": "2026-11-27",
-      "end": "2027-01-26",
-      "city": "Kashihara",
-      "location": "",
-      "description": "",
-      "url": "https://event.nsa.pref.nara.jp/events/01M8DF4W5P95PY207T32ZDPQJ7",
-      "provider": "Nara Prefecture Event Aggregator: Kashihara",
-      "free": false,
-      "costKnown": false,
-      "priceType": "unknown",
-      "priceNote": "",
-      "reviewStatus": "unverified",
-      "section": "ongoing"
-    },
-    {
       "id": "6fb42c84ae3b888b",
       "title": "イルミネーションinかしはら",
       "start": "2026-12-05",
@@ -127,7 +110,7 @@
       "section": "ongoing"
     }
   ],
-  "sourceUpdatedAt": "2026-12-31T03:24:26.320735+00:00",
+  "sourceUpdatedAt": "2027-01-01T01:23:58.868726+00:00",
   "sourceErrors": [],
   "note": "Friday/Monday included only when recognized as Japanese public holidays; event schedules and special opening days require confirmation."
 }
